@@ -1,0 +1,8 @@
+# Ban platform APIs inside pure-logic assembly
+T:Android.*
+T:Java.*
+T:UIKit.*
+T:ObjCRuntime.*
+T:Foundation.*
+T:Microsoft.Maui.*
+T:Xamarin.*

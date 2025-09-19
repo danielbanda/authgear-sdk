@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>netstandard2.1;net9.0</TargetFrameworks>
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Remove="$(MSBuildThisFileDirectory)**\*.cs" />
+        <Compile Include="$(MSBuildThisFileDirectory)**\*.cs" Exclude="$(MSBuildThisFileDirectory)obj\**\*.cs;$(MSBuildThisFileDirectory)**\*.android.cs;$(MSBuildThisFileDirectory)**\*.netstandard.cs;$(MSBuildThisFileDirectory)**\*.ios.cs" />
+    </ItemGroup>
+
+    <ItemGroup Condition="$(TargetFramework.ToLower().Contains('android'))">
+        <Compile Include="$(MSBuildThisFileDirectory)**\*.android.cs" />
+    </ItemGroup>
+
+    <ItemGroup Condition="$(TargetFramework.ToLower.Contains('ios'))">
+        <Compile Include="$(MSBuildThisFileDirectory)**\*.ios.cs" />
+    </ItemGroup>
+
+    <ItemGroup Condition="!( $(TargetFramework.ToLower().Contains('android')) Or $(TargetFramework.ToLower.Contains('ios')) )">
+        <Compile Include="$(MSBuildThisFileDirectory)**\*.netstandard.cs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="3.3.4" PrivateAssets="all"/>
+        <AdditionalFiles Include="BannedSymbols.txt"/>
+        <PackageReference Include="System.Text.Json" Version="9.0.9"/>
+    </ItemGroup>
+
+</Project>
