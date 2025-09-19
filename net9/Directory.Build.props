@@ -1,8 +1,11 @@
 <Project>
-  <PropertyGroup>
-    <Nullable>enable</Nullable>
-    <EnableNETAnalyzers>true</EnableNETAnalyzers>
-    <AnalysisLevel>latest-recommended</AnalysisLevel>
-    <ImplicitUsings>disable</ImplicitUsings>
-  </PropertyGroup>
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+<!--        <EnableNETAnalyzers>true</EnableNETAnalyzers>-->
+<!--        <AnalysisLevel>latest-recommended</AnalysisLevel>-->
+    </PropertyGroup>
+
 </Project>

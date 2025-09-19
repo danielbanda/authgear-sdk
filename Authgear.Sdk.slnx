@@ -1,4 +1,7 @@
 ﻿<Solution>
+  <Folder Name="/.misc/">
+    <File Path="global.json" />
+  </Folder>
   <Project Path="Authgear.Shared.Logic\Authgear.Shared.Logic.csproj" Type="Classic C#" />
   <Project Path="net9\Authgear.Net9.Core\Authgear.Net9.Core.csproj" Type="Classic C#" />
   <Project Path="net9\Authgear.Net9.Linux\Authgear.Net9.Linux.csproj" Type="Classic C#" />
