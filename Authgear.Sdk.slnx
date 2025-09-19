@@ -1,0 +1,53 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="iPhone" />
+    <Platform Name="iPhoneSimulator" />
+  </Configurations>
+  <Project Path="Authgear.Maui\Authgear.Maui.csproj">
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU" />
+  </Project>
+  <Project Path="Authgear.Shared\Authgear.Shared.shproj" />
+  <Project Path="Authgear.Xamarin\Authgear.Xamarin.csproj">
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU" />
+  </Project>
+  <Project Path="MauiSample\MauiSample.csproj" Type="Classic C#">
+    <Configuration Solution="Debug|Any CPU" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Release|Any CPU" Project="Release|Any CPU|Deploy" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU|Deploy" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU|Deploy" />
+  </Project>
+  <Project Path="Sample.Shared\Sample.Shared.shproj" />
+  <Project Path="UnitTest\UnitTest.csproj">
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU" />
+  </Project>
+  <Project Path="XamarinFormSample\XamarinFormSample.Android\XamarinFormSample.Android.csproj" Type="Classic C#">
+    <Configuration Solution="Debug|Any CPU" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU|Deploy" />
+    <Configuration Solution="Release|Any CPU" Project="Release|Any CPU|Deploy" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU|Deploy" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU|Deploy" />
+  </Project>
+  <Project Path="XamarinFormSample\XamarinFormSample.iOS\XamarinFormSample.iOS.csproj" Type="Classic C#">
+    <Configuration Solution="Debug|Any CPU" Project="Debug|iPhoneSimulator" />
+    <Configuration Solution="Release|Any CPU" Project="Release|iPhoneSimulator" />
+  </Project>
+  <Project Path="XamarinFormSample\XamarinFormSample\XamarinFormSample.csproj">
+    <Configuration Solution="Debug|iPhone" Project="Debug|Any CPU" />
+    <Configuration Solution="Debug|iPhoneSimulator" Project="Debug|Any CPU" />
+    <Configuration Solution="Release|iPhone" Project="Release|Any CPU" />
+    <Configuration Solution="Release|iPhoneSimulator" Project="Release|Any CPU" />
+  </Project>
+</Solution>
